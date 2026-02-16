@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To My Love 💕</title>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body>
+    <div class="hearts-bg" id="heartsContainer"></div>
+
+    <div class="container">
+        <header>
+            <h1>💕 To My One & Only 💕</h1>
+            <p class="subtitle">To My Beloved, Ashira Fatiah Aslan</p>
+        </header>
+
+        <!-- Countdown Timer -->
+        <div class="card">
+            <div class="card-content">
+                <h2>⏰ Our Time Together ⏰</h2>
+                <p style="text-align: center; margin-bottom: 30px; font-size: 1.2rem;">Setiap momen bersamamu sangat berharga.</p>
+                
+                <div class="countdown-container">
+                    <div class="countdown-box">
+                        <div class="countdown-number" id="days">0</div>
+                        <div class="countdown-label">Days Together</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="countdown-number" id="hours">0</div>
+                        <div class="countdown-label">Hours</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="countdown-number" id="minutes">0</div>
+                        <div class="countdown-label">Minutes</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="countdown-number" id="seconds">0</div>
+                        <div class="countdown-label">Seconds</div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 40px;">
+                    <h3 style="text-align: center; font-family: 'Caveat', cursive; font-size: 2rem; color: var(--terracotta); margin-bottom: 20px;">Upcoming Adventures</h3>
+                    <div class="milestone">
+                        <h3>🌹 First Meeting</h3>
+                        <p>Di hari pertama kita bertemu, kamu sudah membuat hari itu istimewa</p>
+                    </div>
+                    <div class="milestone">
+                        <h3>✈️ First Trip Together</h3>
+                        <p>Mungkin sebentar lagi kita akan pergi ke suatu tempat yang spesial bersama!</p>
+                    </div>
+                    <div class="milestone">
+                        <h3>💍 Forever & Always</h3>
+                        <p>Setiap hari bersamamu adalah sebuah pencapaian yang layak dirayakan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Photo Gallery -->
+        <div class="card">
+            <div class="card-content">
+                <h2>📸 Our Beautiful Moments 📸</h2>
+                <p style="text-align: center; margin-bottom: 30px; font-size: 1.2rem;">Setiap foto menceritakan kisah kita</p>
+                
+                <div class="photo-gallery">
+                    <div class="photo-slide active">
+                        <img src="./assets/img/photo1.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 10px;" alt="Our Photo">
+                        <div class="photo-caption">"Hari saat kita pertama kali bertemu aku sudah tahu kamu istimewa dari senyuman itu."</div>
+                    </div>
+                    <div class="photo-slide">
+                        <img src="./assets/img/photo2.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 10px;" alt="Our Photo">
+                        <div class="photo-caption">"Kamu memelukku begitu erat dan membuatku merasa aman."</div>
+                    </div>
+                    <div class="photo-slide">
+                        <img src="./assets/img/photo3.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 10px;" alt="Our Photo">
+                        <div class="photo-caption">"Perjalanan dadakan itu petualangan terbaik yang pernah ada!"</div>
+                    </div>
+                    <div class="photo-slide">
+                        <img src="./assets/img/photo4.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 10px;" alt="Our Photo">
+                        <div class="photo-caption">"Hanya hari biasa, tapi terasa sempurna karena aku bersamamu"</div>
+                    </div>
+                    <div class="photo-slide">
+                        <img src="./assets/img/photo5.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 10px;" alt="Our Photo">
+                        <div class="photo-caption">"Saat aku menyadari kalau aku benar-benar sepenuhnya jatuh cinta padamu"</div>
+                    </div>
+                </div>
+
+                <div class="gallery-controls">
+                    <button class="gallery-btn" onclick="previousPhoto()">← Previous</button>
+                    <button class="gallery-btn" onclick="nextPhoto()">Next →</button>
+                    <div class="gallery-dots">
+                        <span class="dot active" onclick="goToPhoto(0)"></span>
+                        <span class="dot" onclick="goToPhoto(1)"></span>
+                        <span class="dot" onclick="goToPhoto(2)"></span>
+                        <span class="dot" onclick="goToPhoto(3)"></span>
+                        <span class="dot" onclick="goToPhoto(4)"></span>
+                    </div>
+                </div>
+
+                <p style="text-align: center; margin-top: 20px; font-size: 0.95rem; color: var(--deep-rose); opacity: 0.8;">
+                </p>
+            </div>
+        </div>
+
+        <!-- Music Player -->
+        <div class="card">
+    <div class="card-content">
+        <h2>🎵 Our Soundtrack 🎵</h2>
+        <div class="music-player">
+            <div class="player-header">
+                <h3 id="currentSong">Perfect - Ed Sheeran</h3>
+                <p class="now-playing">The song that makes me think of you</p>
+            </div>
+
+            <div class="player-controls">
+                <button class="player-btn" onclick="previousSong()">⏮</button>
+                <button class="player-btn" onclick="togglePlay()" id="playBtn">▶️</button>
+                <button class="player-btn" onclick="nextSong()">⏭</button>
+            </div>
+
+            <div class="playlist" id="playlist">
+                </div>
+        </div>
+        
+        <p style="text-align: center; margin-top: 20px; font-size: 0.95rem; color: var(--deep-rose); opacity: 0.8;">
+            Dibuat dengan ❤️ untukmu
+        </p>
+    </div>
+</div>
+        <!-- Animated Timeline -->
+        <div class="card">
+            <div class="card-content">
+                <h2>📖 Our Love Story Timeline 📖</h2>
+                <p style="text-align: center; margin-bottom: 40px; font-size: 1.2rem;">Perjalanan yang membawa kita sampai ke sini</p>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-emoji">✨</div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">September 2025</div>
+                            <h3 style="color: var(--terracotta); margin-bottom: 10px;">The First Spark</h3>
+                            <p>Awal kita bertemu ditempat yang mana kita sendiri tidak menyangkanya.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-emoji">💕</div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">October 2025</div>
+                            <h3 style="color: var(--terracotta); margin-bottom: 10px;">First Date Magic</h3>
+                            <p>Bulan ini dimana ak berani mengungkapkan perasaan yang selama ini aku sembunyikan.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-emoji">❤️</div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">November 2025</div>
+                            <h3 style="color: var(--terracotta); margin-bottom: 10px;">Falling Deeper</h3>
+                            <p>Hari demi hari aku semakin jatuh cinta padamu. Setiap detik bersamamu adalah kenangan yang tak terlupakan.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-emoji">🌹</div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">December 2025</div>
+                            <h3 style="color: var(--terracotta); margin-bottom: 10px;">Officially Ours</h3>
+                            <p>Penutup tahun yang diakhiri dengan kebahagiaan bersama kamu.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-emoji">💖</div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">January 2026</div>
+                            <h3 style="color: var(--terracotta); margin-bottom: 10px;">Today & Forever</h3>
+                            <p>Aku masih semakin jatuh cinta padamu setiap hari. Untuk selamanya kita.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Treasure Hunt -->
+        <div class="card">
+            <div class="card-content">
+                <h2>🔐 Secret Treasure Hunt 🔐</h2>
+                <p style="text-align: center; margin-bottom: 30px; font-size: 1.2rem;">Klik setiap harta karun untuk membuka pesan tersembunyi khusus untukmu!</p>
+                
+                <div class="treasure-grid">
+                    <div class="treasure-box" onclick="unlockTreasure(0)">
+                        <div class="treasure-icon">🎁</div>
+                        <div class="treasure-label">Mystery 1</div>
+                    </div>
+                    <div class="treasure-box" onclick="unlockTreasure(1)">
+                        <div class="treasure-icon">💎</div>
+                        <div class="treasure-label">Mystery 2</div>
+                    </div>
+                    <div class="treasure-box" onclick="unlockTreasure(2)">
+                        <div class="treasure-icon">🌟</div>
+                        <div class="treasure-label">Mystery 3</div>
+                    </div>
+                    <div class="treasure-box" onclick="unlockTreasure(3)">
+                        <div class="treasure-icon">🔮</div>
+                        <div class="treasure-label">Mystery 4</div>
+                    </div>
+                    <div class="treasure-box" onclick="unlockTreasure(4)">
+                        <div class="treasure-icon">🏆</div>
+                        <div class="treasure-label">Mystery 5</div>
+                    </div>
+                    <div class="treasure-box" onclick="unlockTreasure(5)">
+                        <div class="treasure-icon">👑</div>
+                        <div class="treasure-label">Mystery 6</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Video Message -->
+        <div class="card">
+            <div class="card-content">
+                <h2>🎥 A Special Message For You 🎥</h2>
+                <p style="text-align: center; margin-bottom: 20px; font-size: 1.2rem;">I wanted to tell you something in my own words...</p>
+                
+                <div class="video-container">
+                    <div class="video-placeholder" onclick="playVideo()">
+                        <div class="video-icon">▶️</div>
+                        <div class="video-text">Click to watch my message</div>
+                    </div>
+                    <div class="video-instructions">
+                        <p style="font-size: 0.9rem; color: var(--light-gray); margin-top: 10px;">Click the play button above to watch my special message!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quiz Section -->
+        <div class="card">
+            <div class="card-content">
+                <h2>❤️ How Well Do You Know Me? ❤️</h2>
+                <p style="text-align: center; margin-bottom: 30px; font-size: 1.1rem;">Ayo kita lihat seberapa besar perhatian yang sudah kamu berikan! 😊</p>
+                
+                <div class="quiz-question">
+                    <h3>1. Hal yang paling aku suka dari hubungan kita apa??</h3>
+                    <div class="quiz-options" data-correct="0">
+                        <div class="quiz-option" data-answer="0">Benar semua</div>
+                        <div class="quiz-option" data-answer="1">Main game apapun yang kamu suka</div>
+                        <div class="quiz-option" data-answer="2">Nonton film apapun dari pilihan kamu</div>
+                        <div class="quiz-option" data-answer="3">Call an sambil bicara hal random</div>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <h3>2. Apa yang makanan favorit aku?</h3>
+                    <div class="quiz-options" data-correct="0">
+                        <div class="quiz-option" data-answer="0">Nasi Goreng</div>
+                        <div class="quiz-option" data-answer="1">Mie Ayam</div>
+                        <div class="quiz-option" data-answer="2">Roti bakar</div>
+                        <div class="quiz-option" data-answer="3">Martabak</div>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <h3>3. Apa yang paling aku sukain?</h3>
+                    <div class="quiz-options" data-correct="0">
+                        <div class="quiz-option" data-answer="0">Kamu</div>
+                        <div class="quiz-option" data-answer="1">Roblox</div>
+                        <div class="quiz-option" data-answer="2">Film</div>
+                        <div class="quiz-option" data-answer="3">Musik</div>
+                    </div>
+                </div>
+
+                <button onclick="checkQuiz()">Check My Answers!</button>
+
+                <div class="quiz-result" id="quizResult">
+                    <h3 style="font-family: 'Caveat', cursive; font-size: 2rem; color: var(--terracotta); margin-bottom: 15px;">Your Score:</h3>
+                    <div class="score-display" id="scoreDisplay"></div>
+                    <p id="resultMessage"></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Memory Game -->
+        <div class="card">
+            <div class="card-content">
+                <h2>💑 Memory Match Game 💑</h2>
+                <p style="text-align: center; margin-bottom: 20px; font-size: 1.1rem;">Match the pairs of love!</p>
+                <div style="text-align: center; margin-bottom: 20px;">
+                    <span style="font-size: 1.1rem; color: var(--deep-rose);">Moves: <strong id="moves">0</strong> | Matches: <strong id="matches">0/8</strong></span>
+                </div>
+                <div class="memory-grid" id="memoryGrid"></div>
+                <button onclick="resetMemoryGame()">Play Again!</button>
+            </div>
+        </div>
+
+        <!-- Love Coupons -->
+        <div class="card">
+            <div class="card-content">
+                <h2>💝 Love Coupons 💝</h2>
+                <p style="text-align: center; margin-bottom: 30px; font-size: 1.1rem;">Click to reveal your special surprises!</p>
+                <div class="coupons-grid">
+                    <div class="coupon" onclick="scratchCoupon(this)">
+                        <div class="coupon-overlay">✨ SCRATCH ME! ✨</div>
+                        <div class="coupon-content">
+                            <strong>Free Hug</strong>
+                            Berlaku kapan saja, di mana saja! Bisa digunakan tanpa batas. ❤️
+                        </div>
+                    </div>
+                    <div class="coupon" onclick="scratchCoupon(this)">
+                        <div class="coupon-overlay">✨ SCRATCH ME! ✨</div>
+                        <div class="coupon-content">
+                            <strong>Movie Night</strong>
+                            Pilihan film kamu + camilan + pelukan 🎬
+                        </div>
+                    </div>
+                    <div class="coupon" onclick="scratchCoupon(this)">
+                        <div class="coupon-overlay">✨ SCRATCH ME! ✨</div>
+                        <div class="coupon-content">
+                            <strong>Free cheesecake</strong>
+                            Gratis cheesecake buat kamu! 🥞
+                        </div>
+                    </div>
+                    <div class="coupon" onclick="scratchCoupon(this)">
+                        <div class="coupon-overlay">✨ SCRATCH ME! ✨</div>
+                        <div class="coupon-content">
+                            <strong>Lego date</strong>
+                            Membangun karya seni bersama! 🌹
+                        </div>
+                    </div>
+                    <div class="coupon" onclick="scratchCoupon(this)">
+                        <div class="coupon-overlay">✨ SCRATCH ME! ✨</div>
+                        <div class="coupon-content">
+                            <strong>Free travel</strong>
+                            Gratis perjalanan ke tempat impian kamu! ✈️
+                        </div>
+                    </div>
+                    <div class="coupon" onclick="scratchCoupon(this)">
+                        <div class="coupon-overlay">✨ SCRATCH ME! ✨</div>
+                        <div class="coupon-content">
+                            <strong>Get big Ice bear</strong>
+                            Aku akan membelikan kamu boneka Ice Bear yang besar! 🐻
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Love Letter -->
+        <div class="card">
+            <div class="card-content">
+                <h2>💌 Final Words From My Heart 💌</h2>
+                <div class="love-letter">
+                    <p>My Dearest Love,</p>
+                    <p>Creating this website has been a journey through all our beautiful memories. Every game, every photo, every song reminds me why I fell so deeply in love with you.</p>
+                    <p>You make every single day brighter. Your laugh is my favorite sound. Your smile lights up my entire world. Your presence is my safe haven.</p>
+                    <p>Thank you for being my partner in crime, being my home, my biggest supporter, for making me happy. For always making me smile .I can't wait to create a million more memories with you.</p>
+                    <p>you make my days brighter and my heart calmer. with you, everything feels safe and beautiful.  thank you for your patience, your kindness, and the way you always understand me.</p>
+                    <p> i'm so grateful to have you in my life. i hope we can keep growing together and creating more beautiful memories    .</p>
+                    <p>Happy Valentine's Day and Happy Birthday, my forever person. I love you more than all the words on this page could ever express. 💕</p>
+                    <div class="signature">Forever & Always Yours,<br/>[By Al] ✨</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for treasure messages -->
+    <div class="modal" id="treasureModal">
+        <div class="modal-content">
+            <div class="modal-emoji" id="modalEmoji"></div>
+            <div class="modal-message" id="modalMessage"></div>
+            <button class="modal-close" onclick="closeModal()">Close ❤️</button>
+        </div>
+    </div>
+
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
